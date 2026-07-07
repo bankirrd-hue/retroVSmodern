@@ -1,0 +1,26 @@
+{
+  "appName": "Video Hub",
+  "tagline": "Alle Kanalvideos an einem Ort",
+  "search": {
+    "placeholder": "Videos suchen..."
+  },
+  "videos": {
+    "loading": "Videos werden geladen...",
+    "error": "Beim Laden der Videos ist ein Fehler aufgetreten",
+    "retry": "Erneut versuchen",
+    "empty": "Keine Videos gefunden",
+    "views": "Aufrufe",
+    "count": "{{count}} Videos"
+  },
+  "schedule": {
+    "title": "Öffnungszeiten",
+    "openNow": "Jetzt geöffnet",
+    "closedNow": "Jetzt geschlossen",
+    "weekdays": "Montag - Freitag",
+    "saturday": "Samstag",
+    "sunday": "Sonntag",
+    "dayOff": "Ruhetag"
+  },
+  "telegram": "Telegram",
+  "language": "Sprache"
+}

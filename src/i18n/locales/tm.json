@@ -1,0 +1,26 @@
+{
+  "appName": "Video Hub",
+  "tagline": "Kanalyň ähli wideolary bir ýerde",
+  "search": {
+    "placeholder": "Wideolary gözle..."
+  },
+  "videos": {
+    "loading": "Wideolar ýüklenýär...",
+    "error": "Wideolary ýüklemekde ýalňyşlyk ýüze çykdy",
+    "retry": "Gaýtadan synanyş",
+    "empty": "Wideo tapylmady",
+    "views": "görülme",
+    "count": "{{count}} wideo"
+  },
+  "schedule": {
+    "title": "Iş wagty",
+    "openNow": "Häzir açyk",
+    "closedNow": "Häzir ýapyk",
+    "weekdays": "Duşenbe - Anna",
+    "saturday": "Şenbe",
+    "sunday": "Ýekşenbe",
+    "dayOff": "Dynç güni"
+  },
+  "telegram": "Telegram",
+  "language": "Dil"
+}

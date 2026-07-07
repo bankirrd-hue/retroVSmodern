@@ -1,0 +1,26 @@
+{
+  "appName": "Video Hub",
+  "tagline": "All channel videos in one place",
+  "search": {
+    "placeholder": "Search videos..."
+  },
+  "videos": {
+    "loading": "Loading videos...",
+    "error": "An error occurred while loading videos",
+    "retry": "Retry",
+    "empty": "No videos found",
+    "views": "views",
+    "count": "{{count}} videos"
+  },
+  "schedule": {
+    "title": "Working hours",
+    "openNow": "Open now",
+    "closedNow": "Closed now",
+    "weekdays": "Monday - Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "dayOff": "Day off"
+  },
+  "telegram": "Telegram",
+  "language": "Language"
+}

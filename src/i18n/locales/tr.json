@@ -1,0 +1,26 @@
+{
+  "appName": "Video Hub",
+  "tagline": "Tüm kanal videoları tek yerde",
+  "search": {
+    "placeholder": "Video ara..."
+  },
+  "videos": {
+    "loading": "Videolar yükleniyor...",
+    "error": "Videolar yüklenirken bir hata oluştu",
+    "retry": "Tekrar dene",
+    "empty": "Video bulunamadı",
+    "views": "görüntülenme",
+    "count": "{{count}} video"
+  },
+  "schedule": {
+    "title": "Çalışma saatleri",
+    "openNow": "Şu an açık",
+    "closedNow": "Şu an kapalı",
+    "weekdays": "Pazartesi - Cuma",
+    "saturday": "Cumartesi",
+    "sunday": "Pazar",
+    "dayOff": "Tatil günü"
+  },
+  "telegram": "Telegram",
+  "language": "Dil"
+}

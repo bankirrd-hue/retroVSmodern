@@ -1,0 +1,26 @@
+{
+  "appName": "Video Hub",
+  "tagline": "すべてのチャンネル動画を一か所に",
+  "search": {
+    "placeholder": "動画を検索..."
+  },
+  "videos": {
+    "loading": "動画を読み込み中...",
+    "error": "動画の読み込み中にエラーが発生しました",
+    "retry": "再試行",
+    "empty": "動画が見つかりません",
+    "views": "回視聴",
+    "count": "動画 {{count}} 本"
+  },
+  "schedule": {
+    "title": "営業時間",
+    "openNow": "現在営業中",
+    "closedNow": "現在閉店",
+    "weekdays": "月曜日 - 金曜日",
+    "saturday": "土曜日",
+    "sunday": "日曜日",
+    "dayOff": "休業日"
+  },
+  "telegram": "テレグラム",
+  "language": "言語"
+}

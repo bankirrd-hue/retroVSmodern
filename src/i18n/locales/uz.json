@@ -1,0 +1,26 @@
+{
+  "appName": "Video Hub",
+  "tagline": "Kanaldagi barcha videolar bir joyda",
+  "search": {
+    "placeholder": "Videolarni qidirish..."
+  },
+  "videos": {
+    "loading": "Videolar yuklanmoqda...",
+    "error": "Videolarni yuklashda xatolik yuz berdi",
+    "retry": "Qayta urinish",
+    "empty": "Video topilmadi",
+    "views": "ko'rish",
+    "count": "{{count}} ta video"
+  },
+  "schedule": {
+    "title": "Ish vaqti",
+    "openNow": "Hozir ochiq",
+    "closedNow": "Hozir yopiq",
+    "weekdays": "Dushanba - Juma",
+    "saturday": "Shanba",
+    "sunday": "Yakshanba",
+    "dayOff": "Dam olish kuni"
+  },
+  "telegram": "Telegram",
+  "language": "Til"
+}

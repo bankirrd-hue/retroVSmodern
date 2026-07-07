@@ -1,0 +1,26 @@
+{
+  "appName": "Video Hub",
+  "tagline": "所有频道视频尽在一处",
+  "search": {
+    "placeholder": "搜索视频..."
+  },
+  "videos": {
+    "loading": "正在加载视频...",
+    "error": "加载视频时出错",
+    "retry": "重试",
+    "empty": "未找到视频",
+    "views": "次观看",
+    "count": "{{count}} 个视频"
+  },
+  "schedule": {
+    "title": "营业时间",
+    "openNow": "现在营业",
+    "closedNow": "现在关闭",
+    "weekdays": "周一至周五",
+    "saturday": "周六",
+    "sunday": "周日",
+    "dayOff": "休息日"
+  },
+  "telegram": "电报",
+  "language": "语言"
+}

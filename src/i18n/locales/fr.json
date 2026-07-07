@@ -1,0 +1,26 @@
+{
+  "appName": "Video Hub",
+  "tagline": "Toutes les vidéos de la chaîne au même endroit",
+  "search": {
+    "placeholder": "Rechercher des vidéos..."
+  },
+  "videos": {
+    "loading": "Chargement des vidéos...",
+    "error": "Une erreur est survenue lors du chargement des vidéos",
+    "retry": "Réessayer",
+    "empty": "Aucune vidéo trouvée",
+    "views": "vues",
+    "count": "{{count}} vidéos"
+  },
+  "schedule": {
+    "title": "Heures d'ouverture",
+    "openNow": "Ouvert maintenant",
+    "closedNow": "Fermé maintenant",
+    "weekdays": "Lundi - Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche",
+    "dayOff": "Jour de repos"
+  },
+  "telegram": "Telegram",
+  "language": "Langue"
+}
